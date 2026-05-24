@@ -26,7 +26,7 @@ A fun, colourful score tracker built for family game nights. Works as a web app 
 
 ## 🚀 Live Demo
 
-> **[Play it here →](https://YOUR-USERNAME.github.io/card-scorer/)**
+> **[Play it here →](https://danciz.github.io/card-scorer/)**
 > *(Replace with your GitHub Pages URL after deployment)*
 
 ---
